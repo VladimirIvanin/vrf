@@ -4,6 +4,7 @@
   "description": "",
   "author": "Dmitry Sadovsky <dimailn9@gmail.com>",
   "scripts": {
+    "prepare": "NODE_OPTIONS=--openssl-legacy-provider node build/build.js",
     "dev": "webpack-dev-server --progress --config build/webpack.dev.conf.js",
     "start": "npm run dev",
     "unit": "jest --config test/unit/jest.conf.js --no-cache",
